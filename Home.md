@@ -1,0 +1,25 @@
+# Welcome to the BeatTrack wiki!
+
+###  BeatTrack is a mobile application designed to record a person's Blood Pressure and Heart Rate. It allows users to track vital signs related to their cardiovascular health.
+
+# Team Member Details
+
+**Afiat Khan Tahsin** 
+Roll: 1907047 | ([afiat47](https://github.com/afiat47))
+<br>
+**Arpita Kundu** 
+Roll: 1907050 | ([arpita050](https://github.com/arpita050))
+
+# Important Links
+
+* UML Diagram
+* [Mock Up](https://github.com/afiat47/BeatTrack/blob/main/Mock%20Up.png)
+* Javadoc
+
+# Final Project Video
+* 'BeatTrack' final demo
+# Testing Video (Unit, Intent Testing, and Continuous Integration)
+* Unit Testing
+* Intent Testing
+* Continuous Integration
+
