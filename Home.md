@@ -2,6 +2,8 @@
 
 ###  BeatTrack is a mobile application designed to record a person's Blood Pressure and Heart Rate. It allows users to track vital signs related to their cardiovascular health.
 
+_please find more details in the ReadMe file_
+
 # Team Member Details
 
 **Afiat Khan Tahsin** 
