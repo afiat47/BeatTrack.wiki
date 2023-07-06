@@ -18,7 +18,7 @@ Roll: 1907050 | ([arpita050](https://github.com/arpita050))
 
 * UML Diagram
 * [Mock Up](https://github.com/afiat47/BeatTrack/blob/main/Mock%20Up.png)
-* Javadoc
+* [Javadoc](https://afiat47.github.io/forjavadoc/)
 
 # Final Project Video
 * 'BeatTrack' final demo
