@@ -16,7 +16,7 @@ Roll: 1907050 | ([arpita050](https://github.com/arpita050))
 
 # Important Links
 
-* UML Diagram
+* [UML Diagram](https://raw.githubusercontent.com/afiat47/BeatTrack/afiat/UML.jpg)
 * [Mock Up](https://github.com/afiat47/BeatTrack/blob/main/Mock%20Up.png)
 * [Javadoc](https://afiat47.github.io/forjavadoc/)
 
